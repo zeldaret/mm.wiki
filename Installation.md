@@ -38,8 +38,8 @@ export QEMU_IRIX="/path/to/qemu-mips"
 
 Save and close/reopen your terminal window.
 ### Option B
-Ensure that QEMU_IRIX is not a defined environment variable.
-Copy qemu-mips to /path/to/repository/tools/qemu-mips
+Ensure that `QEMU_IRIX` is not a defined environment variable.
+Copy `qemu-mips`to `/path/to/repository/tools/qemu-mips`
 
 ## Step 5:
 Make a fork of the main repository https://github.com/zeldaret/mm.git and clone your fork.
